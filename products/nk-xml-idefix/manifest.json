@@ -1,0 +1,36 @@
+{
+  "slug": "nk-xml-idefix",
+  "name": "NovaKur İdefix Feed",
+  "shortDescription": "İdefix marketplace product XML feed for OpenCart 4. Specialized for books, music, and culture products.",
+  "description": "Export your OpenCart 4 catalog to İdefix marketplace in their required XML format. Specialized for books (ISBN, author, publisher, page count), music (artist, label, duration), and general products. Handles Turkey's 0% VAT on books automatically.",
+  "price": 22.99,
+  "categoryId": "xml-integrations",
+  "developerId": "novakur",
+  "compatibility": [
+    "OpenCart 4.0",
+    "OpenCart 4.1"
+  ],
+  "images": [],
+  "features": [
+    "İdefix XML format",
+    "Book fields: ISBN, author, publisher, page count",
+    "Music fields: artist, label, duration",
+    "0% VAT for books (automatic)",
+    "Category and attribute mapping",
+    "File cache",
+    "OCMOD install"
+  ],
+  "tags": [
+    "idefix",
+    "books",
+    "marketplace",
+    "feed",
+    "xml",
+    "turkey",
+    "opencart4"
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "demoUrl": "",
+  "buildFile": "nk-xml-idefix.ocmod.zip"
+}

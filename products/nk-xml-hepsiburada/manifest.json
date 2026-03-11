@@ -1,0 +1,35 @@
+{
+  "slug": "nk-xml-hepsiburada",
+  "name": "NovaKur Hepsiburada Feed",
+  "shortDescription": "Hepsiburada marketplace product XML feed for OpenCart 4. Automate your catalog sync to Hepsiburada.",
+  "description": "Export your OpenCart 4 products to Hepsiburada in their required XML format. All mandatory fields covered: merchantSku, productName, brand, barcode, price, salePrice, stock, taxRate, images, and attributes. Includes category and attribute mapping in admin panel.",
+  "price": 24.99,
+  "categoryId": "xml-integrations",
+  "developerId": "novakur",
+  "compatibility": [
+    "OpenCart 4.0",
+    "OpenCart 4.1"
+  ],
+  "images": [],
+  "features": [
+    "Hepsiburada XML format",
+    "Category + attribute mapping",
+    "Sale price support",
+    "Multiple product images",
+    "VAT rate configuration",
+    "File cache support",
+    "OCMOD install"
+  ],
+  "tags": [
+    "hepsiburada",
+    "marketplace",
+    "feed",
+    "xml",
+    "turkey",
+    "opencart4"
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "demoUrl": "",
+  "buildFile": "nk-xml-hepsiburada.ocmod.zip"
+}

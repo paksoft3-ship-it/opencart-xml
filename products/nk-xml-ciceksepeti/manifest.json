@@ -1,0 +1,35 @@
+{
+  "slug": "nk-xml-ciceksepeti",
+  "name": "NovaKur Çiçeksepeti Feed",
+  "shortDescription": "Çiçeksepeti marketplace product XML feed for OpenCart 4.",
+  "description": "Export your OpenCart 4 catalog to Çiçeksepeti in their required XML format. Covers product name, description, category, brand, barcode, market price, sale price, stock, images, attributes, and delivery options. Supports Turkish character encoding.",
+  "price": 22.99,
+  "categoryId": "xml-integrations",
+  "developerId": "novakur",
+  "compatibility": [
+    "OpenCart 4.0",
+    "OpenCart 4.1"
+  ],
+  "images": [],
+  "features": [
+    "Çiçeksepeti XML format",
+    "Market price + sale price",
+    "Delivery option settings",
+    "Category mapping",
+    "Turkish character support (UTF-8)",
+    "File cache",
+    "OCMOD install"
+  ],
+  "tags": [
+    "ciceksepeti",
+    "marketplace",
+    "feed",
+    "xml",
+    "turkey",
+    "opencart4"
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "demoUrl": "",
+  "buildFile": "nk-xml-ciceksepeti.ocmod.zip"
+}

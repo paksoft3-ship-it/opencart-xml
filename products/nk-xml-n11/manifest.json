@@ -1,0 +1,35 @@
+{
+  "slug": "nk-xml-n11",
+  "name": "NovaKur N11 Feed",
+  "shortDescription": "N11 marketplace product XML feed for OpenCart 4. Export and sync your catalog to N11.com automatically.",
+  "description": "Generate a fully compliant N11 product feed XML from OpenCart 4. Covers all N11 required fields including stockItems, shipment template, discount blocks for special prices, and attribute mapping. Admin panel with category mapping and API credentials.",
+  "price": 24.99,
+  "categoryId": "xml-integrations",
+  "developerId": "novakur",
+  "compatibility": [
+    "OpenCart 4.0",
+    "OpenCart 4.1"
+  ],
+  "images": [],
+  "features": [
+    "N11 XML format",
+    "Discount block for sale prices",
+    "Shipment template config",
+    "Category mapping panel",
+    "Attribute mapping",
+    "API credentials management",
+    "OCMOD install"
+  ],
+  "tags": [
+    "n11",
+    "marketplace",
+    "feed",
+    "xml",
+    "turkey",
+    "opencart4"
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "demoUrl": "",
+  "buildFile": "nk-xml-n11.ocmod.zip"
+}

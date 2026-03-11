@@ -1,0 +1,36 @@
+{
+  "slug": "nk-xml-amazon-tr",
+  "name": "NovaKur Amazon Turkey Feed",
+  "shortDescription": "Amazon Turkey (amazon.com.tr) product feed for OpenCart 4. Generates both inventory flat file and product listing XML.",
+  "description": "Prepare your OpenCart 4 products for Amazon Turkey Seller Central. Generates two downloadable files: (1) Inventory Loader flat file (tab-separated) for price/stock updates, (2) Product listing XML (AmazonEnvelope) for product detail uploads. Supports EAN/ASIN mapping.",
+  "price": 27.99,
+  "categoryId": "xml-integrations",
+  "developerId": "novakur",
+  "compatibility": [
+    "OpenCart 4.0",
+    "OpenCart 4.1"
+  ],
+  "images": [],
+  "features": [
+    "Amazon Inventory Loader flat file",
+    "AmazonEnvelope product XML",
+    "EAN/ASIN attribute mapping",
+    "MFN/FBA fulfillment channel",
+    "Multiple download formats",
+    "Bullet point mapping",
+    "OCMOD install"
+  ],
+  "tags": [
+    "amazon",
+    "amazon-tr",
+    "marketplace",
+    "feed",
+    "xml",
+    "turkey",
+    "opencart4"
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "demoUrl": "",
+  "buildFile": "nk-xml-amazon-tr.ocmod.zip"
+}

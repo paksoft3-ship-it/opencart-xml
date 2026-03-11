@@ -1,0 +1,208 @@
+{{ header }}{{ column_left }}
+<div id="content">
+  <div class="page-header">
+    <div class="container-fluid">
+      <div class="float-end">
+        <button type="submit" form="form-feed-google" data-bs-toggle="tooltip" title="{{ button_save|default('Save') }}" class="btn btn-primary"><i class="fa-solid fa-save"></i></button>
+        <a href="{{ back }}" data-bs-toggle="tooltip" title="{{ button_back|default('Back') }}" class="btn btn-light"><i class="fa-solid fa-reply"></i></a>
+      </div>
+      <h1>{{ heading_title }}</h1>
+      <ol class="breadcrumb">
+        {% for breadcrumb in breadcrumbs %}
+          <li class="breadcrumb-item"><a href="{{ breadcrumb.href }}">{{ breadcrumb.text }}</a></li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+
+  <div class="container-fluid">
+    <div class="card">
+      <div class="card-header"><i class="fa-solid fa-pencil"></i> {{ text_edit }}</div>
+      <div class="card-body">
+        <form id="form-feed-google" action="{{ save }}" method="post" data-oc-toggle="ajax">
+          <div class="row mb-3">
+            <label class="col-sm-2 col-form-label" for="input-status">{{ entry_status }}</label>
+            <div class="col-sm-10">
+              <select name="feed_google_shopping_status" id="input-status" class="form-select">
+                <option value="1"{{ feed_google_shopping_status ? ' selected' : '' }}>{{ text_enabled }}</option>
+                <option value="0"{{ not feed_google_shopping_status ? ' selected' : '' }}>{{ text_disabled }}</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <label class="col-sm-2 col-form-label" for="input-store">{{ entry_store }}</label>
+            <div class="col-sm-10">
+              <select name="feed_google_shopping_store_id" id="input-store" class="form-select">
+                {% for store in stores %}
+                  <option value="{{ store.store_id }}"{{ store.store_id == feed_google_shopping_store_id ? ' selected' : '' }}>{{ store.name }}</option>
+                {% endfor %}
+              </select>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <label class="col-sm-2 col-form-label" for="input-currency">{{ entry_currency }}</label>
+            <div class="col-sm-10">
+              <select name="feed_google_shopping_currency_code" id="input-currency" class="form-select">
+                {% for currency in currencies %}
+                  <option value="{{ currency.code }}"{{ currency.code == feed_google_shopping_currency_code ? ' selected' : '' }}>{{ currency.title }} ({{ currency.code }})</option>
+                {% endfor %}
+              </select>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <label class="col-sm-2 col-form-label" for="input-language">{{ entry_language }}</label>
+            <div class="col-sm-10">
+              <select name="feed_google_shopping_language_id" id="input-language" class="form-select">
+                {% for language in languages %}
+                  <option value="{{ language.language_id }}"{{ language.language_id == feed_google_shopping_language_id ? ' selected' : '' }}>{{ language.name }}</option>
+                {% endfor %}
+              </select>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <label class="col-sm-2 col-form-label" for="input-include-out-of-stock">{{ entry_include_out_of_stock }}</label>
+            <div class="col-sm-10">
+              <select name="feed_google_shopping_include_out_of_stock" id="input-include-out-of-stock" class="form-select">
+                <option value="1"{{ feed_google_shopping_include_out_of_stock ? ' selected' : '' }}>{{ text_enabled }}</option>
+                <option value="0"{{ not feed_google_shopping_include_out_of_stock ? ' selected' : '' }}>{{ text_disabled }}</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <label class="col-sm-2 col-form-label" for="input-brand-attribute">{{ entry_brand_attribute }}</label>
+            <div class="col-sm-10">
+              <select name="feed_google_shopping_brand_attribute_id" id="input-brand-attribute" class="form-select">
+                <option value="0">-</option>
+                {% for attribute in attributes %}
+                  <option value="{{ attribute.attribute_id }}"{{ attribute.attribute_id == feed_google_shopping_brand_attribute_id ? ' selected' : '' }}>{{ attribute.name }}</option>
+                {% endfor %}
+              </select>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <label class="col-sm-2 col-form-label" for="input-gtin-attribute">{{ entry_gtin_attribute }}</label>
+            <div class="col-sm-10">
+              <select name="feed_google_shopping_gtin_attribute_id" id="input-gtin-attribute" class="form-select">
+                <option value="0">-</option>
+                {% for attribute in attributes %}
+                  <option value="{{ attribute.attribute_id }}"{{ attribute.attribute_id == feed_google_shopping_gtin_attribute_id ? ' selected' : '' }}>{{ attribute.name }}</option>
+                {% endfor %}
+              </select>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <label class="col-sm-2 col-form-label" for="input-mpn-attribute">{{ entry_mpn_attribute }}</label>
+            <div class="col-sm-10">
+              <select name="feed_google_shopping_mpn_attribute_id" id="input-mpn-attribute" class="form-select">
+                <option value="0">-</option>
+                {% for attribute in attributes %}
+                  <option value="{{ attribute.attribute_id }}"{{ attribute.attribute_id == feed_google_shopping_mpn_attribute_id ? ' selected' : '' }}>{{ attribute.name }}</option>
+                {% endfor %}
+              </select>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <label class="col-sm-2 col-form-label" for="input-condition">{{ entry_condition }}</label>
+            <div class="col-sm-10">
+              <select name="feed_google_shopping_condition" id="input-condition" class="form-select">
+                <option value="new"{{ feed_google_shopping_condition == 'new' ? ' selected' : '' }}>{{ text_new }}</option>
+                <option value="used"{{ feed_google_shopping_condition == 'used' ? ' selected' : '' }}>{{ text_used }}</option>
+                <option value="refurbished"{{ feed_google_shopping_condition == 'refurbished' ? ' selected' : '' }}>{{ text_refurbished }}</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <label class="col-sm-2 col-form-label" for="input-cache-hours">{{ entry_cache_hours }}</label>
+            <div class="col-sm-10">
+              <select name="feed_google_shopping_cache_hours" id="input-cache-hours" class="form-select">
+                <option value="1"{{ feed_google_shopping_cache_hours == '1' ? ' selected' : '' }}>1</option>
+                <option value="6"{{ feed_google_shopping_cache_hours == '6' ? ' selected' : '' }}>6</option>
+                <option value="12"{{ feed_google_shopping_cache_hours == '12' ? ' selected' : '' }}>12</option>
+                <option value="24"{{ feed_google_shopping_cache_hours == '24' ? ' selected' : '' }}>24</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <label class="col-sm-2 col-form-label" for="input-excluded-categories">{{ entry_excluded_categories }}</label>
+            <div class="col-sm-10">
+              <select name="feed_google_shopping_excluded_categories[]" id="input-excluded-categories" class="form-select" multiple size="8">
+                {% for category in categories %}
+                  <option value="{{ category.category_id }}"{{ category.category_id in feed_google_shopping_excluded_categories ? ' selected' : '' }}>{{ category.name }}</option>
+                {% endfor %}
+              </select>
+              <div class="form-text">{{ help_excluded_categories }}</div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="card mt-3">
+      <div class="card-header"><i class="fa-solid fa-rss"></i> {{ text_feed_status }}</div>
+      <div class="card-body">
+        <div class="row mb-3">
+          <label class="col-sm-2 col-form-label">{{ text_feed_url }}</label>
+          <div class="col-sm-10">
+            <div class="input-group">
+              <input type="text" id="input-feed-url" class="form-control" value="{{ feed_url }}" readonly />
+              <button type="button" id="button-copy" class="btn btn-outline-secondary">{{ button_copy }}</button>
+            </div>
+            <div class="form-text">{{ help_feed_url }}</div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <label class="col-sm-2 col-form-label">{{ text_last_generated }}</label>
+          <div class="col-sm-10">
+            <div class="form-control-plaintext">{{ last_generated }}</div>
+          </div>
+        </div>
+
+        <div class="d-flex gap-2">
+          <button type="button" id="button-clear-cache" class="btn btn-warning">{{ button_clear_cache }}</button>
+          <a href="{{ merchant_center_url }}" class="btn btn-outline-primary" target="_blank" rel="noopener">{{ button_open_merchant_center }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.getElementById('button-copy').addEventListener('click', function () {
+  var input = document.getElementById('input-feed-url');
+  input.select();
+  input.setSelectionRange(0, 99999);
+  navigator.clipboard.writeText(input.value);
+});
+
+document.getElementById('button-clear-cache').addEventListener('click', function () {
+  fetch('{{ clear_cache }}', {
+    method: 'POST',
+    headers: {
+      'X-Requested-With': 'XMLHttpRequest'
+    }
+  })
+  .then(function (response) { return response.json(); })
+  .then(function (json) {
+    if (json.success) {
+      window.location.reload();
+      return;
+    }
+
+    if (json.error) {
+      alert(json.error);
+    }
+  });
+});
+</script>
+{{ footer }}

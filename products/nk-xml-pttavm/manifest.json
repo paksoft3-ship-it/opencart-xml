@@ -1,0 +1,36 @@
+{
+  "slug": "nk-xml-pttavm",
+  "name": "NovaKur PTT AVM Feed",
+  "shortDescription": "PTT AVM marketplace product XML feed for OpenCart 4.",
+  "description": "Export your OpenCart 4 product catalog to PTT AVM marketplace in their required XML format. Covers all required fields: product ID, name, description, category, brand, barcode, prices, stock, images, cargo company, and attributes.",
+  "price": 19.99,
+  "categoryId": "xml-integrations",
+  "developerId": "novakur",
+  "compatibility": [
+    "OpenCart 4.0",
+    "OpenCart 4.1"
+  ],
+  "images": [],
+  "features": [
+    "PTT AVM XML format",
+    "Category and attribute mapping",
+    "Cargo company settings",
+    "Sale price support",
+    "Multiple images",
+    "File cache",
+    "OCMOD install"
+  ],
+  "tags": [
+    "pttavm",
+    "ptt",
+    "marketplace",
+    "feed",
+    "xml",
+    "turkey",
+    "opencart4"
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "demoUrl": "",
+  "buildFile": "nk-xml-pttavm.ocmod.zip"
+}

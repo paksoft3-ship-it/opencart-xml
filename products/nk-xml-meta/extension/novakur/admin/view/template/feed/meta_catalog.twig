@@ -1,0 +1,44 @@
+
+{{ header }}{{ column_left }}
+<div id="content">
+  <div class="page-header">
+    <div class="container-fluid">
+      <div class="float-end">
+        <button type="submit" form="form-feed-meta_catalog" class="btn btn-primary"><i class="fa-solid fa-save"></i></button>
+        <a href="{{ back }}" class="btn btn-light"><i class="fa-solid fa-reply"></i></a>
+      </div>
+      <h1>{{ heading_title }}</h1>
+      <ol class="breadcrumb">
+        {% for breadcrumb in breadcrumbs %}
+        <li class="breadcrumb-item"><a href="{{ breadcrumb.href }}">{{ breadcrumb.text }}</a></li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+  <div class="container-fluid">
+    <div class="card">
+      <div class="card-header"><i class="fa-solid fa-pencil"></i> {{ text_edit }}</div>
+      <div class="card-body">
+        <form id="form-feed-meta_catalog" action="{{ save }}" method="post" data-oc-toggle="ajax">
+          <div class="row mb-3"><label class="col-sm-2 col-form-label">{{ entry_status }}</label><div class="col-sm-10"><select name="feed_meta_catalog_status" class="form-select"><option value="1"{{ feed_meta_catalog_status ? ' selected' : '' }}>{{ text_enabled }}</option><option value="0"{{ not feed_meta_catalog_status ? ' selected' : '' }}>{{ text_disabled }}</option></select></div></div>
+          <div class="row mb-3"><label class="col-sm-2 col-form-label">{{ entry_language_id }}</label><div class="col-sm-10"><select name="feed_meta_catalog_language_id" class="form-select">{% for language in languages %}<option value="{{ language.language_id }}"{{ language.language_id == feed_meta_catalog_language_id ? ' selected' : '' }}>{{ language.name }}</option>{% endfor %}</select></div></div>
+          <div class="row mb-3"><label class="col-sm-2 col-form-label">{{ entry_currency_code }}</label><div class="col-sm-10"><select name="feed_meta_catalog_currency_code" class="form-select">{% for currency in currencies %}<option value="{{ currency.code }}"{{ currency.code == feed_meta_catalog_currency_code ? ' selected' : '' }}>{{ currency.code }}</option>{% endfor %}</select></div></div>
+          <div class="row mb-3"><label class="col-sm-2 col-form-label">{{ entry_cache_hours }}</label><div class="col-sm-10"><select name="feed_meta_catalog_cache_hours" class="form-select"><option value="1"{{ feed_meta_catalog_cache_hours == '1' ? ' selected' : '' }}>1</option><option value="6"{{ feed_meta_catalog_cache_hours == '6' ? ' selected' : '' }}>6</option><option value="12"{{ feed_meta_catalog_cache_hours == '12' ? ' selected' : '' }}>12</option><option value="24"{{ feed_meta_catalog_cache_hours == '24' ? ' selected' : '' }}>24</option></select></div></div>
+          <div class="row mb-3"><label class="col-sm-2 col-form-label">{{ entry_excluded_categories }}</label><div class="col-sm-10"><select name="feed_meta_catalog_excluded_categories[]" class="form-select" multiple size="6">{% for category in categories %}<option value="{{ category.category_id }}"{{ category.category_id in feed_meta_catalog_excluded_categories ? ' selected' : '' }}>{{ category.name }}</option>{% endfor %}</select></div></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="card mt-3"><div class="card-header">Feed</div><div class="card-body"><div class="input-group mb-3"><input type="text" id="feed-url" class="form-control" value="{{ feed_url }}" readonly><button type="button" id="copy-url" class="btn btn-outline-secondary">{{ button_copy }}</button></div><p class="text-muted">{{ help_feed_url }}</p><p><strong>Last generated:</strong> {{ last_generated }}</p><button type="button" id="clear-cache" class="btn btn-warning">{{ button_clear_cache }}</button></div></div>
+  </div>
+</div>
+<script>
+(function () {
+  var copyBtn = document.getElementById('copy-url');
+  var clearBtn = document.getElementById('clear-cache');
+  var feedInput = document.getElementById('feed-url');
+  if (copyBtn) copyBtn.addEventListener('click', function () { navigator.clipboard.writeText(feedInput.value); });
+  if (clearBtn) clearBtn.addEventListener('click', function () { fetch('{{ clear_cache }}', { method: 'POST' }).then(function () { window.location.reload(); }); });
+})();
+</script>
+{{ footer }}

@@ -1,0 +1,36 @@
+{
+  "slug": "nk-xml-gittigidiyor",
+  "name": "NovaKur GittiGidiyor Feed",
+  "shortDescription": "GittiGidiyor (eBay Turkey) product XML feed for OpenCart 4.",
+  "description": "Export your OpenCart 4 catalog to GittiGidiyor marketplace in their required XML format. Supports fixed price and auction listing types, cargo pricing, category mapping, and attribute mapping. Includes API credentials management and test connection functionality.",
+  "price": 19.99,
+  "categoryId": "xml-integrations",
+  "developerId": "novakur",
+  "compatibility": [
+    "OpenCart 4.0",
+    "OpenCart 4.1"
+  ],
+  "images": [],
+  "features": [
+    "GittiGidiyor XML format",
+    "Fixed price and auction types",
+    "Cargo price settings",
+    "Category and attribute mapping",
+    "API credentials management",
+    "File cache",
+    "OCMOD install"
+  ],
+  "tags": [
+    "gittigidiyor",
+    "ebay",
+    "marketplace",
+    "feed",
+    "xml",
+    "turkey",
+    "opencart4"
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "demoUrl": "",
+  "buildFile": "nk-xml-gittigidiyor.ocmod.zip"
+}

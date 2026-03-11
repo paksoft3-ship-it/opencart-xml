@@ -1,0 +1,35 @@
+{
+  "slug": "nk-xml-trendyol",
+  "name": "NovaKur Trendyol Feed",
+  "shortDescription": "Trendyol marketplace product XML feed for OpenCart 4. Sync your catalog to Turkey's largest e-commerce platform.",
+  "description": "Export your OpenCart 4 product catalog in Trendyol's required XML format. Maps product names, descriptions, images, prices, stock, VAT, cargo settings, and attributes. Includes admin panel for category mapping (OC → Trendyol) and attribute mapping. API credentials management with test connection.",
+  "price": 24.99,
+  "categoryId": "xml-integrations",
+  "developerId": "novakur",
+  "compatibility": [
+    "OpenCart 4.0",
+    "OpenCart 4.1"
+  ],
+  "images": [],
+  "features": [
+    "Trendyol XML format",
+    "Category mapping admin panel",
+    "Attribute mapping (Color, Size, etc.)",
+    "API credentials with test connection",
+    "Sale price support",
+    "Cargo company settings",
+    "OCMOD install"
+  ],
+  "tags": [
+    "trendyol",
+    "marketplace",
+    "feed",
+    "xml",
+    "turkey",
+    "opencart4"
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "demoUrl": "",
+  "buildFile": "nk-xml-trendyol.ocmod.zip"
+}

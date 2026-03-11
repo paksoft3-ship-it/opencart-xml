@@ -1,0 +1,35 @@
+{
+  "slug": "nk-xml-meta",
+  "name": "NovaKur Meta Catalog Feed",
+  "shortDescription": "Facebook/Meta Product Catalog CSV feed for OpenCart 4. Powers dynamic ads and product catalog sync.",
+  "description": "Generate a Meta-compliant product catalog feed (CSV format) from your OpenCart 4 store. Maps all required fields for Facebook dynamic ads: id, title, description, availability, price, sale_price, image_link, brand, color, size, gender. Supports item groups for product variants.",
+  "price": 19.99,
+  "categoryId": "xml-integrations",
+  "developerId": "novakur",
+  "compatibility": [
+    "OpenCart 4.0",
+    "OpenCart 4.1"
+  ],
+  "images": [],
+  "features": [
+    "Meta/Facebook CSV catalog format",
+    "Dynamic ads compatible",
+    "Variant product grouping",
+    "Color/Size/Gender attribute mapping",
+    "Sale price with date ranges",
+    "File cache support",
+    "OCMOD install"
+  ],
+  "tags": [
+    "facebook",
+    "meta",
+    "catalog",
+    "feed",
+    "csv",
+    "opencart4"
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "demoUrl": "",
+  "buildFile": "nk-xml-meta.ocmod.zip"
+}
